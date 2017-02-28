@@ -2,7 +2,10 @@
 ## Components
 
 Note: Every atributte **ngui-model** is an **angular scope model**.
+
 e.g. ngui-model="$ctrl.something"
+
+---
 
 ### Date Picker
 
@@ -55,7 +58,7 @@ e.g. ngui-model="$ctrl.something"
 ### List
 ```html
 <list>
-    <list-item ngui-ondelete="$ctrl.ondelete($index)">
+    <list-item ng-repeat="user in $ctrl.users" ngui-ondelete="$ctrl.ondelete($index)">
         <list-item-fold>
         	<!-- Example -->
         	Name: {{user.name}}
