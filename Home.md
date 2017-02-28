@@ -26,10 +26,6 @@ e.g. ngui-model="$ctrl.something"
 <dropdown ngui-options="$ctrl.names" ngui-placeholder="Name"></dropdown>
 ```
 #### Attributes
-- ngui-options: Scope var *(Required)*
-- ngui-placeholder: String *(Required)*
-- ngui-bordered, use it to make it looks like a select tag,
-- ngui-disabled: Boolean
 
 | Parameter        | Type    | Description                                           |
 | ---------------- |:--------|:------------------------------------------------------|
@@ -97,7 +93,7 @@ Possible classes to scale it: **micro, xmicro, s, xs, m, xm, l, xl, xxl, xxxl**
 
 | Parameter     | Type       | Description                                           |
 | ------------- |:-----------|:------------------------------------------------------|
-| ngui-items    | Array      | List of items you need to sort                        |
+| * ngui-items    | Array      | List of items you need to sort                        |
 
 ---
 
@@ -122,9 +118,6 @@ Possible classes to scale it: **micro, xmicro, s, xs, m, xm, l, xl, xxl, xxxl**
 *Place always this element after the element you want to remark.*
 
 #### Attributes
-- ngui-message: String,
-- ngui-position: top, right, bottom, left,
-- ngui-timeout: Seconds
 
 | Parameter      | Type       | Description                     |
 | ---------------|:-----------|:--------------------------------|
