@@ -79,7 +79,7 @@ e.g. ngui-model="$ctrl.something"
 
 ### Loader
 ```html
-<loader class=""></loader>
+<loader></loader>
 ```
 #### Attributes
 Possible classes to scale it: **micro, xmicro, s, xs, m, xm, l, xl, xxl, xxxl** 
@@ -110,6 +110,12 @@ Possible classes to scale it: **micro, xmicro, s, xs, m, xm, l, xl, xxl, xxxl**
 | * ngui-model  | Number > 0 | The component's current value                         |
 | ngui-label    | Boolean    | Whether you need to show the progress value           |
 | ngui-color    | String     | red, salmon, orange, amber, yellow, lemon, green, emerald, blue, lavender, violet, pink, black, gray |
+
+![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/progbar.png)
+
+with ngui-label
+
+![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/progbar_label.png)
 
 ---
 
