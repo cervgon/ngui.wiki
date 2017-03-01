@@ -86,6 +86,7 @@ e.g. ngui-model="$ctrl.something"
 #### Attributes
 Possible classes to scale it: **micro, xmicro, s, xs, m, xm, l, xl, xxl, xxxl** 
 
+![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/loading.gif)
 
 ---
 
