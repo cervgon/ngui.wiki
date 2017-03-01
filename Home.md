@@ -28,17 +28,26 @@ e.g. ngui-model="$ctrl.something"
 ```html
 <dropdown ngui-options="$ctrl.names" ngui-placeholder="Name"></dropdown>
 ```
-#### Attributes
 
-| Parameter        | Type    | Description                                           |
+#### * ngui-model
+
+| Type    | Description                                           |
+|:--------|:------------------------------------------------------|
+| String  | The component's current value.                        |
+
+#### ngui-options
+
+| Properties       | Type    | Description                                           |
 | ---------------- |:--------|:------------------------------------------------------|
-| * ngui-model     | String  | The component's current value                         |
 | * ngui-options   | Array   | List of posible values                                |
 | ngui-bordered    | Boolean | Whether you need the dropdown looks like a select tag |
 | ngui-disabled    | Boolean | Whether the dropdown is disabled                      |
 
-![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/dropdown.gif)
-![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/dropdown_bordered.gif)
+| Default       | bordered    |
+|:--------------|:--------|
+| ![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/dropdown.gif) | ![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/dropdown_bordered.gif) |
+
+
 
 ---
 
@@ -101,6 +110,8 @@ Possible classes to scale it: **micro, xmicro, s, xs, m, xm, l, xl, xxl, xxxl**
 | ------------- |:-----------|:------------------------------------------------------|
 | * ngui-items    | Array      | List of items you need to sort                        |
 
+![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/pagination.png)
+
 ---
 
 ### Progress Bar
@@ -116,7 +127,7 @@ Possible classes to scale it: **micro, xmicro, s, xs, m, xm, l, xl, xxl, xxxl**
 
 ![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/progbar.png)
 
-with ngui-label
+> with ngui-label
 
 ![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/progbar_label.png)
 
@@ -136,6 +147,16 @@ with ngui-label
 | * ngui-message | String | Text you want to display        |
 | ngui-position  | String | top, right, bottom, left        |
 | ngui-timeout   | Number | Delay in seconds to fade it out |
+
+![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/tooltip_hover.gif) 
+
+![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/tooltip_top.gif) 
+
+![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/tooltip_left.gif)
+
+![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/tooltip_right.gif)
+
+![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/tooltip_bottom.gif) 
 
 ---
 
