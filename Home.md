@@ -135,7 +135,7 @@ Possible classes to scale it: **micro, xmicro, s, xs, m, xm, l, xl, xxl, xxxl**
 
 ### Tooltip
 ```html
-<some-element-you-want-to-remark/>
+<sometag/>
 <tooltip ngui-message="Useful Tip" ngui-position="left" ngui-timeout="3"></tooltip>
 ```
 *Place always this element after the element you want to remark.*
