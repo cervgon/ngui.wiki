@@ -75,6 +75,8 @@ e.g. ngui-model="$ctrl.something"
 | ------------- |:-----------|:------------------------------------------------------|
 | ngui-ondelete | expresion  | Function expected when you click on the delete button |
 
+![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/list.gif)
+
 ---
 
 ### Loader
@@ -107,9 +109,9 @@ Possible classes to scale it: **micro, xmicro, s, xs, m, xm, l, xl, xxl, xxxl**
 #### Attributes
 | Parameter     | Type       | Description                                           |
 | ------------- |:-----------|:------------------------------------------------------|
-| * ngui-model  | Number > 0 | The component's current value                         |
+| * ngui-model  | Number     | The component's current value                         |
 | ngui-label    | Boolean    | Whether you need to show the progress value           |
-| ngui-color    | String     | red, salmon, orange, amber, yellow, lemon, green, emerald, blue, lavender, violet, pink, black, gray |
+| ngui-color    | String     | red, salmon, orange, amber, yellow, lemon, green  emerald, blue, lavender, violet, pink, black, gray |
 
 ![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/progbar.png)
 
@@ -128,11 +130,11 @@ with ngui-label
 
 #### Attributes
 
-| Parameter      | Type       | Description                     |
-| ---------------|:-----------|:--------------------------------|
-| * ngui-message | String     | Text you want to display        |
-| ngui-position  | String     | top, right, bottom, left        |
-| ngui-timeout   | Number > 0 | Delay in seconds to fade it out |
+| Parameter      | Type   | Description                     |
+| ---------------|:-------|:--------------------------------|
+| * ngui-message | String | Text you want to display        |
+| ngui-position  | String | top, right, bottom, left        |
+| ngui-timeout   | Number | Delay in seconds to fade it out |
 
 ---
 
