@@ -42,11 +42,12 @@ e.g. ngui-model="$ctrl.something"
 
 #### ngui-options
 
-| Properties  | Type    | Description                                           |
-| ----------- |:--------|:------------------------------------------------------|
-| * options   | Array   | List of posible values                                |
-| bordered    | Boolean | Whether you need the dropdown looks like a select tag |
-| disabled    | Boolean | Whether the dropdown is disabled                      |
+| Properties    | Type    | Description                                           |
+|:------------- |:--------|:------------------------------------------------------|
+| * options     | Array   | List of posible values                                |
+| * placeholder | String  | Initial text                                          |
+| bordered      | Boolean | Whether you need the dropdown looks like a select tag |
+| disabled      | Boolean | Whether the dropdown is disabled                      |
 
 | Default       | bordered    |
 |:--------------|:--------|
