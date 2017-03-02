@@ -15,7 +15,7 @@ e.g. ngui-model="$ctrl.something"
 #### Attributes
 
 | Parameter     | Type    | Description                                      |
-| --------------|:------- | :------------------------------------------------|
+|:--------------|:------- | :------------------------------------------------|
 | * ngui-model  | Date    | The component's model. Expects a JS Date object  |
 | ngui-disabled | Boolean | Whether the datepicker is disabled               |
 
@@ -26,7 +26,12 @@ e.g. ngui-model="$ctrl.something"
 ### Dropdown
 
 ```html
-<dropdown ngui-options="$ctrl.names" ngui-placeholder="Name"></dropdown>
+<dropdown 	ngui-model="$ctrl.selectedName"
+	      	ngui-options="{
+	            options: $ctrl.names,
+	            placeholder: 'Something',
+	            bordered: true
+	        }"></dropdown>
 ```
 
 #### * ngui-model
@@ -37,11 +42,11 @@ e.g. ngui-model="$ctrl.something"
 
 #### ngui-options
 
-| Properties       | Type    | Description                                           |
-| ---------------- |:--------|:------------------------------------------------------|
-| * ngui-options   | Array   | List of posible values                                |
-| ngui-bordered    | Boolean | Whether you need the dropdown looks like a select tag |
-| ngui-disabled    | Boolean | Whether the dropdown is disabled                      |
+| Properties  | Type    | Description                                           |
+| ----------- |:--------|:------------------------------------------------------|
+| * options   | Array   | List of posible values                                |
+| bordered    | Boolean | Whether you need the dropdown looks like a select tag |
+| disabled    | Boolean | Whether the dropdown is disabled                      |
 
 | Default       | bordered    |
 |:--------------|:--------|
@@ -57,7 +62,7 @@ e.g. ngui-model="$ctrl.something"
 ```
 #### Attributes
 | Parameter    | Type    | Description                   |
-| ------------ |:--------|:------------------------------|
+|:------------ |:--------|:------------------------------|
 | * ngui-model | String  | The component's current value |
 
 ![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/hamburger.gif)
@@ -81,7 +86,7 @@ e.g. ngui-model="$ctrl.something"
 ```
 #### Attributes
 | Parameter     | Type       | Description                                           |
-| ------------- |:-----------|:------------------------------------------------------|
+|:------------- |:-----------|:------------------------------------------------------|
 | ngui-ondelete | expresion  | Function expected when you click on the delete button |
 
 ![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/list.gif)
@@ -107,7 +112,7 @@ Possible classes to scale it: **micro, xmicro, s, xs, m, xm, l, xl, xxl, xxxl**
 - ngui-items: Array
 
 | Parameter     | Type       | Description                                           |
-| ------------- |:-----------|:------------------------------------------------------|
+|:------------- |:-----------|:------------------------------------------------------|
 | * ngui-items    | Array      | List of items you need to sort                        |
 
 ![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/pagination.png)
@@ -143,7 +148,7 @@ Possible classes to scale it: **micro, xmicro, s, xs, m, xm, l, xl, xxl, xxxl**
 #### Attributes
 
 | Parameter      | Type   | Description                     |
-| ---------------|:-------|:--------------------------------|
+|:---------------|:-------|:--------------------------------|
 | * ngui-message | String | Text you want to display        |
 | ngui-position  | String | top, right, bottom, left        |
 | ngui-timeout   | Number | Delay in seconds to fade it out |
