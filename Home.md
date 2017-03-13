@@ -1,10 +1,25 @@
 
 ## Components
 
-Note: Every atributte **ngui-model** is an **angular scope model**.
+Note: 
 
-e.g. ngui-model="$ctrl.something"
+Every atributte **ngui-model** is an **angular scope model**.
+It's two way data binding.
 
+**ngui-model** is one way data binding and it must be an object as you can see below:
+
+e.g. 
+
+```html 
+<dropdown 
+	ngui-model="$ctrl.selectedName"
+  	ngui-options="{
+        options: $ctrl.names,
+        placeholder: 'Something',
+        bordered: true
+	}">
+</dropdown>	
+```
 ---
 
 ### Date Picker
@@ -12,12 +27,21 @@ e.g. ngui-model="$ctrl.something"
 ```html
 <datepicker ngui-model="$ctrl.date"></datepicker>
 ```
-#### Attributes
+#### * ngui-model
 
-| Parameter     | Type    | Description                                      |
-|:--------------|:------- | :------------------------------------------------|
-| * ngui-model  | Date    | The component's model. Expects a JS Date object  |
-| ngui-disabled | Boolean | Whether the datepicker is disabled               |
+| Type    | Description                                           |
+|:--------|:------------------------------------------------------|
+| Date	   | The component's current value.                        |
+
+#### ngui-options
+
+| Properties    | Type    | Description                                           |
+|:------------- |:--------|:------------------------------------------------------|
+| show_calendar | Boolean | Initializes the component with the calendar opened    |
+| visible_date  | Date    | Placeholder data, defaults to current date            |
+| isoString     | Boolean | Whether your ngui-model it's a iso string             |
+| disabled      | Boolean | Whether the datepicker is disabled                    |
+
 
 ![alt tag](https://raw.githubusercontent.com/cervgon/ngui/master/images/datepicker.gif)
 
@@ -45,7 +69,8 @@ e.g. ngui-model="$ctrl.something"
 | Properties    | Type    | Description                                           |
 |:------------- |:--------|:------------------------------------------------------|
 | * options     | Array   | List of posible values                                |
-| * placeholder | String  | Initial text                                          |
+| placeholder   | String  | Initial text, defaults to 'Select'                    |
+| opened        | Boolean | Initializes the component with the options opened     |
 | bordered      | Boolean | Whether you need the dropdown looks like a select tag |
 | disabled      | Boolean | Whether the dropdown is disabled                      |
 
